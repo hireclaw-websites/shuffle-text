@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShuffleText - Matrix Text Scrambler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="matrix-bg"></div>
+    <div class="container">
+        <header>
+            <h1 class="glitch" data-text="SHUFFLETEXT">SHUFFLETEXT</h1>
+            <p class="subtitle">Matrix-style text scrambler/decoder</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="input-text">Enter text to scramble:</label>
+                <textarea id="input-text" placeholder="Type something here..." rows="4"></textarea>
+            </div>
+
+            <div class="presets-section">
+                <label>Preset phrases:</label>
+                <div class="presets">
+                    <button class="preset-btn" data-text="Wake up, Neo...">Wake up, Neo...</button>
+                    <button class="preset-btn" data-text="The Matrix has you...">The Matrix has you...</button>
+                    <button class="preset-btn" data-text="Follow the white rabbit.">Follow the white rabbit.</button>
+                    <button class="preset-btn" data-text="There is no spoon.">There is no spoon.</button>
+                    <button class="preset-btn" data-text="I know kung fu.">I know kung fu.</button>
+                    <button class="preset-btn" data-text="System failure imminent.">System failure imminent.</button>
+                </div>
+            </div>
+
+            <div class="controls-section">
+                <div class="speed-control">
+                    <label for="speed">Scramble Speed:</label>
+                    <input type="range" id="speed" min="10" max="200" value="50">
+                    <span id="speed-value">50ms</span>
+                </div>
+                <button id="scramble-btn" class="scramble-btn">
+                    <span class="btn-text">SCRAMBLE</span>
+                    <span class="btn-glitch"></span>
+                </button>
+            </div>
+
+            <div class="output-section">
+                <label>Output:</label>
+                <div id="output" class="output-text">Waiting for input...</div>
+                <button id="copy-btn" class="copy-btn">📋 Copy Result</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with 💚 by ShuffleText</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
